@@ -1,4 +1,4 @@
-Hey, I'm Daniel!
+Hey, I'm Daniel! I'm a CS student at Queen's University.
 
 I enjoy building software, mainly trading systems right now.
 
